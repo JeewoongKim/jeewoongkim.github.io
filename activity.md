@@ -23,6 +23,8 @@ layout: default
 
 | Label | Contribution |
 | :--- | :--- |
+| <span class="oss-tag oss-tag--system-sw">System SW</span> | Fix premature SoC resets from incorrect Infineon 22-bit WDT match-bit calculation · [#126626](https://github.com/zephyrproject-rtos/zephyr/pull/126626) |
+| <span class="oss-tag oss-tag--system-sw">System SW</span> | Fix DMA channel leaks on STM32 SDMMC initialization failures · [#126754](https://github.com/zephyrproject-rtos/zephyr/pull/126754) |
 | <span class="oss-tag oss-tag--system-sw">System SW</span> | Introduce type-safe socket polling interfaces · MISRA C Rule 17.1 · [#118426](https://github.com/zephyrproject-rtos/zephyr/pull/118426) |
 | <span class="oss-tag oss-tag--testing-ci">Testing & CI</span> | Prevent CI from skipping tests after substantive code changes · [#116998](https://github.com/zephyrproject-rtos/zephyr/pull/116998) |
 | <span class="oss-tag oss-tag--testing-ci">Testing & CI</span> | Prevent CI from skipping tests affected by snippet changes · [#121480](https://github.com/zephyrproject-rtos/zephyr/pull/121480) |
