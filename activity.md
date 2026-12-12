@@ -35,7 +35,7 @@ layout: default
 | Label | Contribution |
 | :--- | :--- |
 | <span class="oss-tag oss-tag--testing-ci">Testing & CI</span> | Develop fuzzing build infrastructure to standardize OSS-Fuzz target builds and packaging · [#6547](https://github.com/microsoft/msquic/pull/6547) |
-| <span class="oss-tag oss-tag--fuzzing">Fuzzing</span> | Extract raw packet parsers and add a libFuzzer target · [#6349](https://github.com/microsoft/msquic/pull/6349) · <span class="oss-meta">Under review</span> |
+| <span class="oss-tag oss-tag--fuzzing">Fuzzing</span> | Extract raw packet parsers and add a libFuzzer target · [#6349](https://github.com/microsoft/msquic/pull/6349) |
 | <span class="oss-tag oss-tag--testing-ci">Testing & CI</span> | Add unit tests for valid and malformed IPv4/UDP packets · [#6312](https://github.com/microsoft/msquic/pull/6312) · <span class="oss-meta">Reviewed, pending</span> |
 {: .oss-label-table }
 
