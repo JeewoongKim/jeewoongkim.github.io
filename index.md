@@ -15,7 +15,7 @@ His research has covered real-world regression bug analysis, continuous fuzzing,
 ## Technical Focus
 
 - Automated Software Testing
-- FUzzing & Dynamic Analysis
+- Fuzzing & Dynamic Analysis
 - Regression Bug Discovery & Validation
 - Requirements-to-Test Traceability
 <br><br>
